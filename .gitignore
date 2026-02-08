@@ -1,0 +1,7 @@
+waste_env/
+dataset/
+__pycache__/
+*.pth
+*.pt
+*.onnx
+*.pkl
