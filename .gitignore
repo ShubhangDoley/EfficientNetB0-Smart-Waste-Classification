@@ -5,3 +5,30 @@ __pycache__/
 *.pt
 *.onnx
 *.pkl
+
+# Allow the main trained model so others can run predict.py
+!waste_classifier.pth
+
+# Built distributions and eggs
+build/
+dist/
+*.egg-info/
+
+# Environments
+.env
+venv/
+env/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Python caches and logs
+*.pyc
+*.pyo
+*.log
